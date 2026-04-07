@@ -1,0 +1,7 @@
+{
+  "name": "MyoScan AI",
+  "description": "AI-powered muscle mass analysis and fitness profiling using advanced vision technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
